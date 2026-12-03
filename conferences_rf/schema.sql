@@ -1,5 +1,5 @@
-CREATE DATABASE IF NOT EXISTS conferences_rf CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-USE conferences_rf;
+CREATE DATABASE IF NOT EXISTS db CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE db;
 
 -- Таблица пользователей
 CREATE TABLE users (
