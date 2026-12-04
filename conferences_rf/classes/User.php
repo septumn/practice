@@ -19,8 +19,8 @@ class User extends Database {
             $errors[] = "ФИО: только символы кириллицы и пробелы.";
         }
         // Валидация Телефона
-        if (!preg_match('/^8\(\d{3}\)\d{3}-\d{2}-\d{2}$/', $data['phone'])) {
-            $errors[] = "Телефон: формат 8(XXX)XXX-XX-XX.";
+        if (!preg_match('/^8\(\d{3}\)-\d{3}-\d{2}-\d{2}$/', $data['phone'])) {
+            $errors[] = "Телефон: формат 8(XXX)-XXX-XX-XX.";
         }
         // Валидация Email
         if (!filter_var($data['email'], FILTER_VALIDATE_EMAIL)) {

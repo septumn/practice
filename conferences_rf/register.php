@@ -16,7 +16,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         <label>Логин (латиница/цифры, мин. 6):</label><input type="text" name="login" required>
         <label>Пароль (мин. 8):</label><input type="password" name="password" required>
         <label>ФИО (Кириллица):</label><input type="text" name="full_name" required>
-        <label>Телефон 8(XXX)XXX-XX-XX:</label><input type="text" name="phone" id="phone" required>
+        <label>Телефон 8(XXX)-XXX-XX-XX:</label><input type="text" name="phone" id="phone" required>
         <label>Email:</label><input type="email" name="email" required>
         <button type="submit">Создать пользователя</button>
     </form>
