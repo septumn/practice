@@ -41,7 +41,7 @@ metadata:
   name: php-site
 spec:
   selector:
-    name: php-site
+    app: php-site
   ports:
     - port: 80
       targetPort: 80
